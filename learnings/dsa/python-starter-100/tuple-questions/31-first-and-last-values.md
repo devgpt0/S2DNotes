@@ -21,7 +21,7 @@ Index `0` is the first value and index `-1` is the last value.
 
 ```python
 def first_and_last(values: tuple[int, ...]) -> tuple[int, int]:
-    if len(values) == 0:
+    if len(values) < 2:
         raise ValueError("values must not be empty")
 
     return values[0], values[-1]
